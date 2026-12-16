@@ -1,0 +1,6 @@
+{
+  "name": "RULEBREAK",
+  "description": "A surreal 3D geometric puzzle game where the world has rules—until it breaks them. Master shifting gravity, physical shadows, object duplication, and unexpected betrayals across 15 handcrafted chambers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
